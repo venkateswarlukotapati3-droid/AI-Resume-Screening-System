@@ -1,0 +1,234 @@
+
+/* =================================
+   GLOBAL STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+  background: linear-gradient(135deg, #172554, #1e40af);
+  color: white;
+  padding: 28px 45px;
+  box-shadow: 0 4px 15px #00000015;
+}
+
+.header h2 {
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+.header p {
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+/* =================================
+   MAIN CONTAINER
+================================= */
+
+.container {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 20px;
+}
+
+.container h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #172554;
+}
+
+.container > p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* =================================
+   CARDS
+================================= */
+
+.card {
+  background: white;
+  padding: 28px;
+  margin-top: 25px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px #00000008;
+}
+
+.card h2 {
+  color: #172554;
+  font-size: 21px;
+  margin-bottom: 20px;
+}
+
+/* =================================
+   FILE INPUT
+================================= */
+
+input[type="file"] {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  background: #f8fafc;
+  border: 1px dashed #94a3b8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card input[type="file"] + p {
+  margin-top: 12px;
+  color: #2563eb;
+  font-size: 14px;
+}
+
+/* =================================
+   TEXTAREA
+================================= */
+
+textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  resize: vertical;
+  font-size: 15px;
+  font-family: inherit;
+  outline: none;
+  transition: 0.2s;
+}
+
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb15;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.analyze-button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.analyze-button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.analyze-button:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* =================================
+   ANALYSIS RESULT
+================================= */
+
+.card h3 {
+  display: inline-block;
+  margin: 10px 0 20px;
+  padding: 12px 18px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-radius: 8px;
+}
+
+.card p {
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  margin-bottom: 8px;
+}
+
+/* =================================
+   CANDIDATE RANKING TABLE
+================================= */
+
+table {
+  width: 100%;
+  margin-top: 22px;
+  border-collapse: collapse;
+  background: white;
+}
+
+thead {
+  background: #172554;
+  color: white;
+}
+
+th,
+td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+th {
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background: #eff6ff;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+  .header {
+    padding: 22px;
+  }
+
+  .container {
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  .container h1 {
+    font-size: 24px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  th,
+  td {
+    padding: 11px;
+    font-size: 12px;
+  }
+
+  .analyze-button {
+    width: 100%;
+  }
+}
